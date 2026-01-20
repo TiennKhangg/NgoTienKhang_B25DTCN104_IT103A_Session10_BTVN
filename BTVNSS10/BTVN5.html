@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN5</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: aliceblue;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .menu_big,
+        .menu_small {
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .menu_big:hover,
+        .menu_small:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu_big {
+            flex: 1 1 350px;
+            font-size: 22px;
+        }
+
+        .menu_small {
+            flex: 1 1 200px;
+            font-size: 18px;
+        }
+
+        img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .price {
+            color: goldenrod;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Món nổi bật hôm nay</h1>
+
+    <div class="menu">
+        <div class="menu_big">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ZxaWy-EPf6Ca4Xl7T5Egp18yhfs8v7vcWA&s">
+            <p>Grilled Wagyu Beef Tenderloin</p>
+            <p class="price">1.200.000 đ</p>
+        </div>
+
+        <div class="menu_small">
+            <img src="https://www.inspiredtaste.net/wp-content/uploads/2018/08/Pan-Seared-Scallops-Recipe-1200.jpg">
+            <p>Seared Scallops</p>
+            <p class="price">320.000 đ</p>
+        </div>
+
+        <div class="menu_small">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7-TwotAAH3fjtQyqDpBAS-9mnxJ62HRm-2w&s">
+            <p>Truffle Deviled Eggs</p>
+            <p class="price">180.000 đ</p>
+        </div>
+
+        <div class="menu_big">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoK_m8ofJMQlJiWmCLsRNTQPbOjyUAAOmiZw&s">
+            <p>Lobster Bisque</p>
+            <p class="price">420.000 đ</p>
+        </div>
+
+        <div class="menu_big">
+            <img src="https://jfoodie.ca/cdn/shop/articles/AdobeStock_1016949499_520x500_8a452dc8-9c0b-4c19-bfbb-7f5fdfe2a930.jpg?v=1745168488">
+            <p>Pan-Seared Foie Gras</p>
+            <p class="price">580.000 đ</p>
+        </div>
+    </div>
+
+</body>
+</html>
